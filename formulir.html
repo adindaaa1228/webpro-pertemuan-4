@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Formulir Pendaftaran Praktikan</title>
+
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #2f80ed;
+        }
+
+        .form-container {
+            width: 420px;
+            margin: 70px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #2f80ed;
+        }
+
+        label {
+            display: block;
+            margin-top: 12px;
+            font-weight: 500;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            border-color: #2f80ed;
+            outline: none;
+        }
+
+        textarea {
+            height: 70px;
+        }
+
+        .button-group {
+            margin-top: 18px;
+            text-align: right;
+        }
+
+        button {
+            padding: 7px 14px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .submit {
+            background: #2f80ed;
+            color: white;
+        }
+
+        .cancel {
+            background: #bdbdbd;
+            color: white;
+        }
+
+        button:hover {
+            opacity: 0.9;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="form-container">
+
+        <h2>Formulir Pendaftaran Praktikan</h2>
+
+        <form>
+
+            <label>Nama</label>
+            <input type="text" value="Adinda Olivia">
+
+            <label>NIM</label>
+            <input type="text" value="2311102245">
+
+            <label>Username</label>
+            <input type="text" placeholder="Praktikum">
+
+            <label>Password</label>
+            <input type="password">
+
+            <label>Email</label>
+            <input type="email" placeholder="Input Email">
+
+            <label>Jenis Kelamin</label>
+            <input type="radio" name="jk"> Pria
+            <input type="radio" name="jk"> Wanita
+
+            <label>Hobi</label>
+            <input type="checkbox"> Renang <br>
+            <input type="checkbox"> Bersepeda <br>
+            <input type="checkbox"> Memancing
+
+            <label>Jenjang Pendidikan</label>
+            <select>
+                <option>---Pilih---</option>
+                <option>Tamat D3</option>
+                <option>Tamat S1</option>
+                <option>Tamat S2</option>
+                <option>Tamat S3</option>
+            </select>
+
+            <label>Kritik & Saran</label>
+            <textarea></textarea>
+
+            <div class="button-group">
+                <button type="reset" class="cancel">Cancel</button>
+                <button type="submit" class="submit">Submit</button>
+            </div>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
